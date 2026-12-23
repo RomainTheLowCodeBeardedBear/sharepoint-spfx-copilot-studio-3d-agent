@@ -1,58 +1,69 @@
 # Low Code Bearded Bear Park
 
-A 3D onboarding adventure: explore a national park, complete quests, and watch your bear's beard grow from three chin hairs to legendary.
+**What if onboarding was a place you explore, instead of a list of pages to read?**
 
-**Status: first SharePoint version.** One quest, seven zones to discover. It runs as an SPFx 1.24 web part and also locally, without SharePoint.
+Low Code Bearded Bear Park is a 3D adventure game for new employees that runs inside a SharePoint intranet. You are a young bear on your first day in a national park. You have 90 days to go from new recruit to bearded legend.
 
-To rebuild everything in your own tenant (site, lists, HR pages and agent), follow the [setup guide](docs/setup/README.md).
+![Title screen: an orange bear in a purple hoodie, in front of mountains](docs/images/title.jpg)
 
-## Run it locally
+## The idea
 
-Requires Node.js 22.14, 24 or 26.
+New employees usually get the same welcome: an intranet full of useful pages that nobody has time to read. Benefits, pay, training, remote work, who to call: it is all there, and it is hard to know where to start.
+
+This project turns that intranet into a park. **Each HR topic becomes a place to visit:**
+
+| Place | What you learn there |
+| --- | --- |
+| Base camp | First day, contacts, time off |
+| Career trail | Training, mentoring, internal moves |
+| Hot springs | Health cover and wellbeing |
+| Honey reserve | Pay, bonuses, retirement |
+| Campfire | Values and team life |
+| Watchtower | Company rules and safety |
+| Day 90 summit | The end of the trail |
+
+You walk around, help the bears who live there and complete quests. The more you learn, the longer your beard grows.
+
+## What it feels like
+
+**You get lost? Ask a bear.** All 19 of them can chat. Behind them is a Copilot Studio agent that knows the park and can look things up in the HR pages. It gives you the start of an answer, then points you to the right place.
+
+![Nina the bear answers a question about health insurance and offers to walk the player there](docs/images/chat.jpg)
+
+**You don't know the way? The bear takes you there.** Say "take me there" and it leads the way while your bear follows.
+
+![The two bears arrive at the hot springs, next to a sign](docs/images/hot-springs.jpg)
+
+And while you wander, you overhear the locals. Their gossip hints at places worth a visit.
+
+## Where the project stands
+
+It is a working demo, not a finished product.
+
+- **Ready:** the whole park, the first quest ("Your first day"), the chat, the guided walks, saved progress, French and English.
+- **Next:** quests for the other places. For now, they have a sign to read and bears to talk to.
+
+The company, its people and its HR rules are fictional.
+
+## What it is made of
+
+- **SharePoint** hosts the game, signs players in and saves their progress in a list.
+- **SPFx** packages the game as a web part, so there is no server to run.
+- **Three.js** draws the park. Every model is built in code: no external models, textures, sounds or fonts.
+- **Copilot Studio** gives the bears their answers. It is optional: without it, the game keeps its scripted dialogues.
+
+## Try it
+
+**On your computer**, without SharePoint. Requires Node.js 22.14, 24 or 26:
 
 ```
 npm install
 npm run dev
 ```
 
-Useful addresses while developing:
+Then open `http://localhost:5180`. The game starts in French; the FR/EN button switches to English.
 
-- `/?beard=1` previews the final beard (any value from 0 to 1)
-- `/?debug` exposes the game as `window.game`
-
-## Deploy it to SharePoint
-
-1. Run `npm run build`. The package is created in `sharepoint/solution/bearded-bear-park.sppkg`.
-2. Upload it to an app catalog (tenant or site) and deploy it.
-3. Create the list below, then add the web part to a page. It also works as a full-page app.
-
-The game signs players in with their SharePoint session and saves their progress in a list at `Lists/OnboardingProgress`:
-
-| Internal name | Type |
-| --- | --- |
-| `Player` | Person, indexed |
-| `QuestsCompleted`, `ZonesDiscovered` | Number |
-| `BeardLevel` | Number, percentage |
-| `GameState` | Multiple lines, plain text |
-
-Players need permission to add and edit items. In the list's advanced settings, limit reading and editing to items created by the user. Scores are computed in the browser, so do not use them as proof of training.
-
-## Let the bears answer questions (optional)
-
-Every bear can chat through a Copilot Studio agent. Without this setup, the game keeps its scripted dialogues.
-
-1. In Copilot Studio, publish an agent and share it with the players. Its Microsoft 365 Agents SDK page shows the environment ID and schema name.
-2. In Microsoft Entra ID, create a single-tenant app registration with no secret. Add your SharePoint root address, such as `https://contoso.sharepoint.com`, as a **Single-page application** redirect URI.
-3. Give it the delegated permission `CopilotStudio.Copilots.Invoke` from the Power Platform API, and grant admin consent.
-4. Edit the web part and fill in the environment ID, schema name and client ID.
-
-To chat in the local preview, also add the `http://localhost:5180` redirect URI and create `dev/.env.local` with `VITE_TENANT_ID`, `VITE_CLIENT_ID`, `VITE_ENVIRONMENT_ID` and `VITE_AGENT_SCHEMA`. Open the preview with `localhost`, not `127.0.0.1`.
-
-Ask a bear to take you somewhere (“take me there”, “emmène-moi”) and it shows the way while your bear follows. Press a movement key to take back control.
-
-Each question sends the player's first name, zone and quest progress to the agent, and may consume Copilot credits. Set a monthly limit on the agent.
-
-The game starts in French. Players switch to English with the FR/EN button.
+**In your own SharePoint**, follow the [setup guide](docs/setup/README.md). It covers the site, the data and the agent, with the agent instructions and the HR pages ready to copy. The package is in the [releases](../../releases).
 
 ## Controls
 
@@ -64,7 +75,15 @@ The game starts in French. Players switch to English with the FR/EN button.
 | E | Talk, read |
 | Mouse drag, wheel | Look around, zoom |
 
-## How it is organised
+## For developers
+
+`npm run build` runs the checks and creates the package in `sharepoint/solution/bearded-bear-park.sppkg`.
+
+While developing, `/?beard=1` previews the final beard (any value from 0 to 1) and `/?debug` exposes the game as `window.game`.
+
+To chat with the bears locally, add `http://localhost:5180` as a redirect URI of the app registration. Then create `dev/.env.local` with `VITE_TENANT_ID`, `VITE_CLIENT_ID`, `VITE_ENVIRONMENT_ID` and `VITE_AGENT_SCHEMA`. Open the preview with `localhost`, not `127.0.0.1`.
+
+### How the code is organised
 
 - `src/game/` is the 3D engine (Three.js). It knows nothing about React or SharePoint.
 - `src/App.tsx` holds the interface: dialogues, puzzle, map.
@@ -73,5 +92,3 @@ The game starts in French. Players switch to English with the FR/EN button.
 - `src/progress.ts` holds the quest rules and the `ProgressStore` contract. `src/sharePointStore.ts` implements it for SharePoint; the local preview uses the browser.
 - `src/webparts/` is the SPFx wrapper, `dev/` is the local preview.
 - `docs/setup/` explains how to set up the site, the data and the agent. It includes the agent instructions and the HR pages.
-
-Every 3D model is built in code: no external models, textures, sounds or fonts. The company and its people are fictional.
