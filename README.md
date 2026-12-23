@@ -4,6 +4,25 @@
 
 Low Code Bearded Bear Park is a 3D adventure game for new employees that runs inside a SharePoint intranet. You are a young bear on your first day in a national park. You have 90 days to go from new recruit to bearded legend.
 
+**It is also a technology demo: a live Copilot Studio agent, on the Microsoft Copilot harness, inside a 3D application that runs in an SPFx web part in SharePoint.**
+
+```mermaid
+flowchart LR
+  subgraph SP[SharePoint page]
+    subgraph WP[SPFx web part]
+      G[3D game<br/>Three.js + React] <--> C[Chat with the bears]
+    end
+  end
+  C <-->|Microsoft 365 Agents SDK<br/>signed in as the player| A[Copilot Studio agent<br/>Microsoft Copilot harness]
+  A --> K[HR pages and park guide]
+  G <--> L[(SharePoint list<br/>player progress)]
+```
+
+- **No chat iframe:** the bears speak in the game's own interface.
+- **No middle server:** the browser talks to the agent directly, with the player's own account and no secret in the code.
+- **The agent knows the game:** each question carries the bear, the place and the quest progress.
+- **The game reacts to the agent:** when an answer names a place, the bear can walk you there.
+
 ![Title screen: an orange bear in a purple hoodie, in front of mountains](docs/images/title.jpg)
 
 ## The idea
@@ -50,7 +69,7 @@ The company, its people and its HR rules are fictional.
 - **SharePoint** hosts the game, signs players in and saves their progress in a list.
 - **SPFx** packages the game as a web part, so there is no server to run.
 - **Three.js** draws the park. Every model is built in code: no external models, textures, sounds or fonts.
-- **Copilot Studio** gives the bears their answers. It is optional: without it, the game keeps its scripted dialogues.
+- **Copilot Studio** gives the bears their answers, through an agent on the Microsoft Copilot harness. It is optional: without it, the game keeps its scripted dialogues.
 
 ## Try it
 
