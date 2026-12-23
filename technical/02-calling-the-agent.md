@@ -45,7 +45,7 @@ Step 3 must start from a click, otherwise the browser blocks the window. So a si
 
 ## Opening the conversation early
 
-Creating a conversation took about 5 seconds in one early test. The chat calls `connect()` as soon as it opens, while the player types. The promise is stored, so a question sent early waits for the same conversation instead of opening another one.
+Creating a conversation takes about 2 seconds. The chat calls `connect()` as soon as it opens, while the player types. The promise is stored, so a question sent early waits for the same conversation instead of opening another one.
 
 ## Reading the stream
 
@@ -71,15 +71,26 @@ The agent sends **activities**, not one answer. Three kinds matter:
 
 ## Speed
 
-Measured on this project, by hand and on a few questions only:
+Measured in the browser on 23 December 2026: 10 new conversations with 2 questions each, a model on its lowest reasoning level, an agent hosted in the United States and called from France.
 
-| Situation | Time |
-|---|---|
-| First question of a conversation | 14 to 16 s |
-| Next questions | 7 to 9 s |
-| High reasoning level, broad sources | More than 26 s |
+| Median (min to max) | First question | Second question |
+|---|---|---|
+| Until the first search starts | 8.5 s (6.4 to 14.3) | 3.8 s (3.3 to 5.3) |
+| SharePoint search | 1.0 s (0.8 to 2.4) | 1.0 s (0.5 to 2.5) |
+| From the search to the first word | 1.5 s (1.4 to 3.7) | 1.6 s (1.4 to 2.9) |
+| **First word visible** | **11.1 s (8.6 to 17.4)** | **6.7 s (5.6 to 8.2)** |
 
-What helped: a lower reasoning level, narrower knowledge, instructions that answer "where" questions without a search, and handling walks in the game. What makes the wait bearable: a bear "scratching their beard".
+Opening the conversation takes 1.8 s more, usually while the player types.
+
+What this shows:
+
+- **The search is short.** Most of the wait comes before it.
+- **Streaming does not shorten the wait here.** The answer arrives in 25 to 52 pieces, but all within about 0.06 s, at the end.
+- **The agent searched every time**, even for "where" questions that its instructions already answer.
+
+This is one agent, one tenant and one moment, and the second question was always the same one. Do not read it as a general benchmark.
+
+What helped: a lower reasoning level (an early test on High took more than 26 s), narrower knowledge, and handling walks in the game. What makes the wait bearable: a bear "scratching their beard".
 
 ---
 

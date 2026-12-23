@@ -34,7 +34,7 @@ Je suis bloqué
 | Knowledge | HR pages, park guide | When the content changes |
 | Context block | Bear, zone, quest, language | Every question |
 
-The map is in the instructions on purpose. "Where do I learn about X?" is the most common question, and it should not cost a search.
+The map is in the instructions on purpose. "Where do I learn about X?" is the most common question, and the answer should not depend on a search. In our measurements the agent searched anyway, so this makes the answer reliable, not faster.
 
 ## Instructions: less script, more judgement
 

@@ -29,7 +29,7 @@
 
 ## Limits
 
-- **Speed.** 7 to 16 seconds per answer is long for a game.
+- **Speed.** 6 to 17 seconds per answer is long for a game. See the [measurements](02-calling-the-agent.md#speed).
 - **One quest.** The other places have a sign and bears to talk to.
 - **Language.** The choice of English is not remembered. The instructions, park guide and context block are in French.
 - **Accessibility.** Windows and the chat work with the keyboard and announce changes. The 3D world itself is not usable without sight.

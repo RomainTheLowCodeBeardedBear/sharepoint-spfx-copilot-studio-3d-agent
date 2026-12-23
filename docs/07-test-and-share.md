@@ -32,7 +32,7 @@ When the limit is reached, the bears stop answering. The rest of the game still 
 
 The second question proves that the agent reads your HR pages. If only that one fails, see [Troubleshooting](09-troubleshooting.md#the-agent-does-not-find-the-hr-pages).
 
-Expect 7 to 15 seconds per answer. The first one of a conversation is the slowest.
+Expect about 11 seconds for the first answer of a conversation, sometimes 17, then about 7.
 
 ## 3. Share the agent
 
