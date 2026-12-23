@@ -138,6 +138,10 @@ Setup, local chat and packaging are in [Change the game yourself](docs/10-change
 - `src/webparts/` is the SPFx wrapper, `dev/` is the local preview.
 - `docs/` is the tutorial. `kit/` holds what it asks you to copy: agent instructions, HR pages, park guide and two helper scripts.
 
-## License
+## License and spirit
 
-[MIT](LICENSE). You can use, change and share this project, as long as you keep the copyright notice. The libraries it uses keep their own licenses.
+This is a personal research and demo project, shared for free so that others can learn from it. It is not a product: there is no support, no guarantee and nothing to buy.
+
+- **The code and the guides** are under the [MIT license](LICENSE). Use them, change them and share them, as long as you keep the copyright notice.
+- **The name "Low Code Bearded Bear" and the bear mascot** represent the author and are not part of that license. If you publish your own version, please give it another name and another hero.
+- **The libraries** it uses keep their own licenses. Microsoft product names and screenshots belong to Microsoft. This project is not affiliated with Microsoft or endorsed by it.
