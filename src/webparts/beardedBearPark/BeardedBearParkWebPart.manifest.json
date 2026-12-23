@@ -1,0 +1,22 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/spfx/client-side-web-part-manifest.schema.json",
+  "id": "c3c759b3-ef22-49b0-b7ac-f9ae8c38e081",
+  "alias": "BeardedBearParkWebPart",
+  "componentType": "WebPart",
+  "version": "*",
+  "manifestVersion": 2,
+  "requiresCustomScript": false,
+  "supportedHosts": ["SharePointFullPage", "SharePointWebPart"],
+  "supportsFullBleed": true,
+  "preconfiguredEntries": [{
+    "groupId": "5c03119e-3074-46fd-976b-c60198311f70",
+    "group": { "default": "Advanced" },
+    "title": { "default": "Low Code Bearded Bear Park" },
+    "description": {
+      "default": "A 3D onboarding adventure: explore the park, complete quests and grow your beard.",
+      "fr-FR": "Une aventure d'onboarding en 3D : explore le parc, termine les quêtes et fais pousser ta barbe."
+    },
+    "officeFabricIconFontName": "Game",
+    "properties": {}
+  }]
+}

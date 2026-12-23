@@ -1,0 +1,35 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/spfx-build/package-solution.schema.json",
+  "solution": {
+    "name": "Low Code Bearded Bear Park",
+    "id": "0444786f-d921-4ed3-9ce2-f4a020ada99b",
+    "version": "1.0.2.0",
+    "includeClientSideAssets": true,
+    "skipFeatureDeployment": true,
+    "developer": {
+      "name": "The Low Code Bearded Bear",
+      "websiteUrl": "",
+      "privacyUrl": "",
+      "termsOfUseUrl": "",
+      "mpnId": "Undefined-1.24.2"
+    },
+    "metadata": {
+      "shortDescription": { "default": "A 3D onboarding adventure for SharePoint" },
+      "longDescription": { "default": "Explore a national park, complete onboarding quests and watch your bear's beard grow. Progress is saved in a SharePoint list." },
+      "screenshotPaths": [],
+      "videoUrl": "",
+      "categories": []
+    },
+    "features": [
+      {
+        "title": "Low Code Bearded Bear Park",
+        "description": "Adds the Low Code Bearded Bear Park web part.",
+        "id": "6f70aaa0-500c-418e-9822-c56b749982d9",
+        "version": "1.0.2.0"
+      }
+    ]
+  },
+  "paths": {
+    "zippedPackage": "solution/bearded-bear-park.sppkg"
+  }
+}

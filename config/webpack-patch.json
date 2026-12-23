@@ -1,0 +1,4 @@
+{
+  "$schema": "../node_modules/@microsoft/spfx-heft-plugins/lib-commonjs/plugins/webpackPatchPlugin/webpack-patch-plugin.schema.json",
+  "patchFiles": ["./config/keep-license-in-bundle.js"]
+}

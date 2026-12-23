@@ -1,0 +1,16 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/spfx-build/config.2.0.schema.json",
+  "version": "2.0",
+  "bundles": {
+    "bearded-bear-park-web-part": {
+      "components": [
+        {
+          "entrypoint": "./lib/webparts/beardedBearPark/BeardedBearParkWebPart.js",
+          "manifest": "./src/webparts/beardedBearPark/BeardedBearParkWebPart.manifest.json"
+        }
+      ]
+    }
+  },
+  "externals": {},
+  "localizedResources": {}
+}

@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="fr">
+  <head>
+    <meta charset="utf-8" />
+    <title>Test de l'agent</title>
+    <style>
+      body { max-width: 760px; margin: 32px auto; padding: 0 16px; font: 16px/1.5 "Segoe UI", sans-serif; color: #2a1050; }
+      form { display: flex; gap: 8px; margin: 16px 0; }
+      input { flex: 1; padding: 10px; font: inherit; }
+      button { padding: 10px 18px; font: inherit; }
+      #answer { min-height: 60px; padding: 16px; background: #f4effb; white-space: pre-wrap; }
+      #log { font: 13px/1.5 Consolas, monospace; white-space: pre-wrap; overflow-wrap: anywhere; }
+    </style>
+  </head>
+  <body>
+    <h1>Test de l'agent</h1>
+    <button id="login" type="button">Se connecter</button> <span id="account"></span>
+    <form id="ask">
+      <input id="question" aria-label="Question" value="Où est-ce que je peux en apprendre plus sur la mutuelle ?" />
+      <button id="send" disabled>Envoyer</button>
+    </form>
+    <div id="answer" aria-live="polite"></div>
+    <h2>Mesures</h2>
+    <div id="log"></div>
+    <script type="module" src="/agent-test.ts"></script>
+  </body>
+</html>

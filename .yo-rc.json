@@ -1,0 +1,22 @@
+{
+  "@microsoft/generator-sharepoint": {
+    "whichFolder": "subdir",
+    "solutionName": "bearded-bear-park",
+    "environment": "spo",
+    "packageManager": "npm",
+    "skipFeatureDeployment": true,
+    "useGulp": false,
+    "componentType": "webpart",
+    "template": "react",
+    "componentName": "Bearded Bear Park",
+    "componentDescription": "A 3D onboarding adventure",
+    "plusBeta": false,
+    "isCreatingSolution": true,
+    "nodeVersion": "24.14.0",
+    "sdksVersions": {},
+    "version": "1.24.2",
+    "libraryName": "bearded-bear-park",
+    "libraryId": "0444786f-d921-4ed3-9ce2-f4a020ada99b",
+    "solutionShortDescription": "bearded-bear-park description"
+  }
+}
