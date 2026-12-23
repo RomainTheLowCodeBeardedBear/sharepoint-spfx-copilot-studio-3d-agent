@@ -98,7 +98,21 @@ Only here for Copilot Studio? Read guides [4](docs/04-create-the-agent.md), [5](
 
 ## Understand how it works
 
-The [technical guide](technical/README.md) explains the architecture, the connection to the agent, the 3D world, and when to choose SPFx or Copilot Managed Runtime. It also has a [specification](technical/rebuild-spec.md) to rebuild the idea with an AI coding tool.
+Curious about what is under the hood? The technical guide explains how it is built, and why.
+
+**[Open the technical guide](technical/README.md)**
+
+| | Page | What you learn |
+|---|---|---|
+| 1 | [Architecture](technical/01-architecture.md) | Who talks to whom, and the journey of one question |
+| 2 | [Calling the agent from the browser](technical/02-calling-the-agent.md) | **The Microsoft Copilot harness, live in a web page** |
+| 3 | [Giving the agent context](technical/03-agent-context.md) | One agent for 19 bears, and answers that trigger actions |
+| 4 | [The 3D world](technical/04-3d-world.md) | Terrain, bears, camera and guided walks, all in code |
+| 5 | [SharePoint and SPFx](technical/05-sharepoint-and-spfx.md) | Saving, lazy loading and packaging |
+| 6 | [Choices and limits](technical/06-choices-and-limits.md) | What was rejected, what is weak, what is not tested |
+| 7 | [SPFx or Copilot Managed Runtime?](technical/07-spfx-or-cmr.md) | **Cost, governance and security compared** |
+
+Working with an AI coding tool? Give it [AGENTS.md](AGENTS.md) to change this project, or the [rebuild specification](technical/rebuild-spec.md) to make your own version with another theme.
 
 ## Controls
 
@@ -123,3 +137,7 @@ Setup, local chat and packaging are in [Change the game yourself](docs/10-change
 - `src/progress.ts` holds the quest rules and the `ProgressStore` contract. `src/sharePointStore.ts` implements it for SharePoint; the local preview uses the browser.
 - `src/webparts/` is the SPFx wrapper, `dev/` is the local preview.
 - `docs/` is the tutorial. `kit/` holds what it asks you to copy: agent instructions, HR pages, park guide and two helper scripts.
+
+## License
+
+[MIT](LICENSE). You can use, change and share this project, as long as you keep the copyright notice. The libraries it uses keep their own licenses.
