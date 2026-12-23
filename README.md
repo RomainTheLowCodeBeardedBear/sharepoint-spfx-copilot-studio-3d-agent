@@ -72,7 +72,29 @@ npm run dev
 
 Then open `http://localhost:5180`. The game starts in French; the FR/EN button switches to English.
 
-**In your own SharePoint**, follow the [setup guide](docs/setup/README.md). It covers the site, the data and the agent, with the agent instructions and the HR pages ready to copy. The package is in the [releases](../../releases).
+**In your own SharePoint**, follow the tutorial below. You do not need to write code.
+
+## Follow the tutorial
+
+Never done this before? Start at the top and go in order. Each guide says where to click, what to type and what you should see.
+
+**[Start here](docs/00-before-you-start.md)**
+
+| | Guide | Result |
+|---|---|---|
+| 0 | [Before you start](docs/00-before-you-start.md) | You have the files and the right people |
+| 1 | [Prepare the site](docs/01-prepare-the-site.md) | HR pages for the agent to read |
+| 2 | [Create the progress list](docs/02-create-the-progress-list.md) | A place to save progress |
+| 3 | [Install the game](docs/03-install-the-game.md) | **You can play** |
+| 4 | [Create the agent in Copilot Studio](docs/04-create-the-agent.md) | An agent that speaks like a bear |
+| 5 | [Allow the game to call the agent](docs/05-allow-the-connection.md) | A safe connection, with no secret |
+| 6 | [Connect the agent to the game](docs/06-connect-the-agent.md) | **The bears answer you** |
+| 7 | [Test, share and control the cost](docs/07-test-and-share.md) | Your colleagues can play |
+| 8 | [Update the game](docs/08-update-the-game.md) | A new version, progress kept |
+| 9 | [Troubleshooting](docs/09-troubleshooting.md) | What each message means |
+| 10 | [Change the game yourself](docs/10-change-the-game.md) | Your own version |
+
+Only here for Copilot Studio? Read guides [4](docs/04-create-the-agent.md), [5](docs/05-allow-the-connection.md) and [6](docs/06-connect-the-agent.md).
 
 ## Controls
 
@@ -86,11 +108,7 @@ Then open `http://localhost:5180`. The game starts in French; the FR/EN button s
 
 ## For developers
 
-`npm run build` runs the checks and creates the package in `sharepoint/solution/bearded-bear-park.sppkg`.
-
-While developing, `/?beard=1` previews the final beard (any value from 0 to 1) and `/?debug` exposes the game as `window.game`.
-
-To chat with the bears locally, add `http://localhost:5180` as a redirect URI of the app registration. Then create `dev/.env.local` with `VITE_TENANT_ID`, `VITE_CLIENT_ID`, `VITE_ENVIRONMENT_ID` and `VITE_AGENT_SCHEMA`. Open the preview with `localhost`, not `127.0.0.1`.
+Setup, local chat and packaging are in [Change the game yourself](docs/10-change-the-game.md). While developing, `/?beard=1` previews the final beard and `/?debug` exposes the game as `window.game`.
 
 ### How the code is organised
 
@@ -100,4 +118,4 @@ To chat with the bears locally, add `http://localhost:5180` as a redirect URI of
 - `src/content.ts` holds the texts, in French and English. `src/chatter.ts` holds what park regulars say in their bubbles.
 - `src/progress.ts` holds the quest rules and the `ProgressStore` contract. `src/sharePointStore.ts` implements it for SharePoint; the local preview uses the browser.
 - `src/webparts/` is the SPFx wrapper, `dev/` is the local preview.
-- `docs/setup/` explains how to set up the site, the data and the agent. It includes the agent instructions and the HR pages.
+- `docs/` is the tutorial. `kit/` holds what it asks you to copy: agent instructions, HR pages, park guide and two helper scripts.

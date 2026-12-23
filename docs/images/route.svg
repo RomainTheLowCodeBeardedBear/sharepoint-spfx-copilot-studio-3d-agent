@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 250" width="1120" height="250" role="img" aria-labelledby="t" font-family="Segoe UI, system-ui, -apple-system, Helvetica, Arial, sans-serif" text-anchor="middle">
+<title id="t">The route: guides 1 to 3 install the game, guides 4 to 6 add the agent, guide 7 opens it to others</title>
+<rect width="1120" height="250" rx="16" fill="#220d42"/>
+<path d="M100 98H1020" stroke="#9b7fd0" stroke-width="4" stroke-dasharray="4 10" stroke-linecap="round"/>
+<circle cx="100" cy="98" r="30" fill="#2fdcec"/><text x="100" y="107" font-size="26" font-weight="800" fill="#220d42">1</text><text x="100" y="158" font-size="19" font-weight="700" fill="#fff">Site</text><text x="100" y="181" font-size="15" fill="#d9ccf2">HR pages</text>
+<circle cx="253" cy="98" r="30" fill="#2fdcec"/><text x="253" y="107" font-size="26" font-weight="800" fill="#220d42">2</text><text x="253" y="158" font-size="19" font-weight="700" fill="#fff">List</text><text x="253" y="181" font-size="15" fill="#d9ccf2">Progress</text>
+<circle cx="407" cy="98" r="30" fill="#2fdcec"/><text x="407" y="107" font-size="26" font-weight="800" fill="#220d42">3</text><text x="407" y="158" font-size="19" font-weight="700" fill="#fff">Game</text><text x="407" y="181" font-size="15" fill="#d9ccf2">Install</text>
+<circle cx="560" cy="98" r="30" fill="#ffe100"/><text x="560" y="107" font-size="26" font-weight="800" fill="#220d42">4</text><text x="560" y="158" font-size="19" font-weight="700" fill="#fff">Agent</text><text x="560" y="181" font-size="15" fill="#d9ccf2">Copilot Studio</text>
+<circle cx="713" cy="98" r="30" fill="#ffe100"/><text x="713" y="107" font-size="26" font-weight="800" fill="#220d42">5</text><text x="713" y="158" font-size="19" font-weight="700" fill="#fff">Permission</text><text x="713" y="181" font-size="15" fill="#d9ccf2">Entra ID</text>
+<circle cx="866" cy="98" r="30" fill="#ffe100"/><text x="866" y="107" font-size="26" font-weight="800" fill="#220d42">6</text><text x="866" y="158" font-size="19" font-weight="700" fill="#fff">Connect</text><text x="866" y="181" font-size="15" fill="#d9ccf2">3 values</text>
+<circle cx="1020" cy="98" r="30" fill="#ff8a3d"/><text x="1020" y="107" font-size="26" font-weight="800" fill="#220d42">7</text><text x="1020" y="158" font-size="19" font-weight="700" fill="#fff">Share</text><text x="1020" y="181" font-size="15" fill="#d9ccf2">Test, limit</text>
+<text x="253" y="222" font-size="17" font-weight="700" fill="#2fdcec">You can play</text>
+<text x="713" y="222" font-size="17" font-weight="700" fill="#ffe100">The bears answer</text>
+<text x="1020" y="222" font-size="17" font-weight="700" fill="#ff8a3d">Everyone plays</text>
+<text x="253" y="42" font-size="15" font-weight="700" letter-spacing="2" fill="#2fdcec">THE GAME</text>
+<text x="713" y="42" font-size="15" font-weight="700" letter-spacing="2" fill="#ffe100">THE AGENT</text>
+<text x="1020" y="42" font-size="15" font-weight="700" letter-spacing="2" fill="#ff8a3d">OTHERS</text>
+</svg>
