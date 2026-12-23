@@ -6,17 +6,7 @@ Low Code Bearded Bear Park is a 3D adventure game for new employees that runs in
 
 **It is also a technology demo: a live Copilot Studio agent, on the Microsoft Copilot harness, inside a 3D application that runs in an SPFx web part in SharePoint.**
 
-```mermaid
-flowchart LR
-  subgraph SP[SharePoint page]
-    subgraph WP[SPFx web part]
-      G[3D game<br/>Three.js + React] <--> C[Chat with the bears]
-    end
-  end
-  C <-->|Microsoft 365 Agents SDK<br/>signed in as the player| A[Copilot Studio agent<br/>Microsoft Copilot harness]
-  A --> K[HR pages and park guide]
-  G <--> L[(SharePoint list<br/>player progress)]
-```
+![Diagram: in a SharePoint page, an SPFx web part holds the 3D game and the chat. The chat talks to a Copilot Studio agent on the Microsoft Copilot harness, which reads the HR pages and the park guide. The game saves progress in a SharePoint list.](docs/images/architecture.svg)
 
 - **No chat iframe:** the bears speak in the game's own interface.
 - **No middle server:** the browser talks to the agent directly, with the player's own account and no secret in the code.
