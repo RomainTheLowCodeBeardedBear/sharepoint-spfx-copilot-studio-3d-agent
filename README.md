@@ -96,6 +96,10 @@ Never done this before? Start at the top and go in order. Each guide says where 
 
 Only here for Copilot Studio? Read guides [4](docs/04-create-the-agent.md), [5](docs/05-allow-the-connection.md) and [6](docs/06-connect-the-agent.md).
 
+## Understand how it works
+
+The [technical guide](technical/README.md) explains the architecture, the connection to the agent, the 3D world, and when to choose SPFx or Copilot Managed Runtime. It also has a [specification](technical/rebuild-spec.md) to rebuild the idea with an AI coding tool.
+
 ## Controls
 
 | Key | Action |

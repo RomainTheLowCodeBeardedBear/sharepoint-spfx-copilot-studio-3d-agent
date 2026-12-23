@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 560" width="1120" height="560" role="img" aria-labelledby="t" text-anchor="middle" font-family="Segoe UI, system-ui, -apple-system, Helvetica, Arial, sans-serif">
+<title id="t">The journey of one question, from the player to the agent and back</title>
+<rect width="1120" height="560" rx="16" fill="#220d42"/>
+<path d="M95 66V536" stroke="#5b3a94" stroke-width="2" stroke-dasharray="3 7"/><rect x="23" y="24" width="144" height="42" rx="9" fill="#5b21a6"/><text x="95" y="51" font-size="18" font-weight="700" fill="#fff">Player</text>
+<path d="M305 66V536" stroke="#5b3a94" stroke-width="2" stroke-dasharray="3 7"/><rect x="233" y="24" width="144" height="42" rx="9" fill="#5b21a6"/><text x="305" y="51" font-size="18" font-weight="700" fill="#fff">Game</text>
+<path d="M545 66V536" stroke="#5b3a94" stroke-width="2" stroke-dasharray="3 7"/><rect x="473" y="24" width="144" height="42" rx="9" fill="#5b21a6"/><text x="545" y="51" font-size="18" font-weight="700" fill="#fff">Entra ID</text>
+<path d="M775 66V536" stroke="#5b3a94" stroke-width="2" stroke-dasharray="3 7"/><rect x="703" y="24" width="144" height="42" rx="9" fill="#5b21a6"/><text x="775" y="51" font-size="18" font-weight="700" fill="#fff">Agent</text>
+<path d="M1010 66V536" stroke="#5b3a94" stroke-width="2" stroke-dasharray="3 7"/><rect x="938" y="24" width="144" height="42" rx="9" fill="#5b21a6"/><text x="1010" y="51" font-size="18" font-weight="700" fill="#fff">SharePoint</text>
+<path d="M101 118H291" stroke="#ffe100" stroke-width="3"/><path d="M299 118l-12 -6v12z" fill="#ffe100"/><text x="200" y="109" font-size="15" fill="#fff" stroke="#220d42" stroke-width="5" paint-order="stroke">Asks a question</text>
+<rect x="193" y="144" width="224" height="34" rx="8" fill="#3b1a73" stroke="#ff8a3d" stroke-width="2"/><text x="305" y="167" font-size="16" fill="#fff">Adds bear, place, quest</text>
+<path d="M311 218H531" stroke="#2fdcec" stroke-width="3"/><path d="M539 218l-12 -6v12z" fill="#2fdcec"/><text x="425" y="209" font-size="15" fill="#fff" stroke="#220d42" stroke-width="5" paint-order="stroke">Token for this player</text>
+<path d="M539 268H319" stroke="#2fdcec" stroke-width="3" stroke-dasharray="7 5"/><path d="M311 268l12 -6v12z" fill="#2fdcec"/><text x="425" y="259" font-size="15" fill="#fff" stroke="#220d42" stroke-width="5" paint-order="stroke">Delegated token</text>
+<path d="M311 318H761" stroke="#ffe100" stroke-width="3"/><path d="M769 318l-12 -6v12z" fill="#ffe100"/><text x="540" y="309" font-size="15" fill="#fff" stroke="#220d42" stroke-width="5" paint-order="stroke">Question + context</text>
+<path d="M781 368H996" stroke="#9b7fd0" stroke-width="3"/><path d="M1004 368l-12 -6v12z" fill="#9b7fd0"/><text x="892" y="359" font-size="15" fill="#fff" stroke="#220d42" stroke-width="5" paint-order="stroke">Search, if needed</text>
+<path d="M1004 418H789" stroke="#9b7fd0" stroke-width="3" stroke-dasharray="7 5"/><path d="M781 418l12 -6v12z" fill="#9b7fd0"/><text x="892" y="409" font-size="15" fill="#fff" stroke="#220d42" stroke-width="5" paint-order="stroke">Only what the player may read</text>
+<path d="M769 468H319" stroke="#ffe100" stroke-width="3" stroke-dasharray="7 5"/><path d="M311 468l12 -6v12z" fill="#ffe100"/><text x="540" y="459" font-size="15" fill="#fff" stroke="#220d42" stroke-width="5" paint-order="stroke">Answer, as a stream</text>
+<path d="M299 518H109" stroke="#ffe100" stroke-width="3" stroke-dasharray="7 5"/><path d="M101 518l12 -6v12z" fill="#ffe100"/><text x="200" y="509" font-size="15" fill="#fff" stroke="#220d42" stroke-width="5" paint-order="stroke">Bubble + walk button</text>
+</svg>
