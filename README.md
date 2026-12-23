@@ -13,7 +13,9 @@ Low Code Bearded Bear Park is a 3D adventure game for new employees that runs in
 - **The agent knows the game:** each question carries the bear, the place and the quest progress.
 - **The game reacts to the agent:** when an answer names a place, the bear can walk you there.
 
-![Title screen: an orange bear in a purple hoodie, in front of mountains](docs/images/title.jpg)
+![Demo: the player asks Nina the bear about health insurance, she answers, then walks the player to the hot springs](docs/images/demo.webp)
+
+*A real conversation with the agent, edited for length. [Download the video](../../releases/download/v1.0.2/bearded-bear-park-demo.mp4) (23 seconds, no sound).*
 
 ## The idea
 
