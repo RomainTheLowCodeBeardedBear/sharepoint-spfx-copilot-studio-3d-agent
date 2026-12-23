@@ -4,6 +4,8 @@ A 3D onboarding adventure: explore a national park, complete quests, and watch y
 
 **Status: first SharePoint version.** One quest, seven zones to discover. It runs as an SPFx 1.24 web part and also locally, without SharePoint.
 
+To rebuild everything in your own tenant (site, lists, HR pages and agent), follow the [setup guide](docs/setup/README.md).
+
 ## Run it locally
 
 Requires Node.js 22.14, 24 or 26.
@@ -70,5 +72,6 @@ The game starts in French. Players switch to English with the FR/EN button.
 - `src/content.ts` holds the texts, in French and English. `src/chatter.ts` holds what park regulars say in their bubbles.
 - `src/progress.ts` holds the quest rules and the `ProgressStore` contract. `src/sharePointStore.ts` implements it for SharePoint; the local preview uses the browser.
 - `src/webparts/` is the SPFx wrapper, `dev/` is the local preview.
+- `docs/setup/` explains how to set up the site, the data and the agent. It includes the agent instructions and the HR pages.
 
 Every 3D model is built in code: no external models, textures, sounds or fonts. The company and its people are fictional.
