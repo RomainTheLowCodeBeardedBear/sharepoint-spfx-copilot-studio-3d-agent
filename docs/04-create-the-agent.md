@@ -4,6 +4,10 @@
 
 One agent plays every bear. With each question, the game tells it which bear it is, where the player stands and how the quest is going.
 
+> **Your screens look a little different?** The screenshots were taken in December 2026 in an *early access* environment, where new features arrive first. The steps are the same in a regular environment.
+>
+> To get early access too, a Power Platform administrator creates an environment in the [admin center](https://admin.powerplatform.microsoft.com), chooses the **United States** region and ticks the early access option. Its data is then stored in the United States: use it for tests, not for real HR content.
+
 ## 1. Create it
 
 1. Open [Copilot Studio](https://copilotstudio.microsoft.com).
